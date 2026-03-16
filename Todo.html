@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        th,td{padding: 10px;}
+        input{margin: 10px 0px; padding: 10px;border-radius: 10px;border: none;}
+        button{width: 70px;height:35px ;border: none;background-color: green; color: whitesmoke;border-radius: 10px;}
+        form{background-color: tomato;padding: 10px;border-radius: 10px;width: fit-content;margin: 0px auto;}
+        table{background-color: black;margin: 0px auto;border: 1px solid grey;border-collapse: collapse;color: white;width: 1200px;}
+        #btn1{background-color: red;margin: 0px 5px;}#btn2{background-color: goldenrod;margin: 0px 5px;}#btn3{background-color: goldenrod}
+        button:hover{transform: scale(1.05);box-shadow: 1px 1px 20px rgb(223, 223, 223);}
+    </style>
+</head>
+<body >
+    <form onsubmit="change(event)">
+        <input id="name" type="text" placeholder="name"><br>
+        <input id="age" type="number" placeholder="age" ><br>
+        <input id="pass" type="password" placeholder="password" ><br>
+        <button type="submit">click</button>
+        <button type="button" id="btn3" onclick="removeAllRows()">Reset</button>
+    </form>
+
+    <br>
+    <br>
+
+    <table border="1">
+        <thead>
+            <tr><th>Name</th><th>Age</th><th>Password</th><th>Action</th></tr>
+        </thead>
+        <tbody id="data"></tbody>
+    </table>
+    
+</body>
+<script src="Todo.js"></script>
+</html>
